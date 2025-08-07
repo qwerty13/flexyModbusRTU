@@ -1,5 +1,5 @@
 /*
-** flexyModbusRTU - Flexible / lightweight Modbus slave library for ESP32 supporting any Stream
+** flexyModbusRTU - Flexible / lightweight Modbus slave library for Arduino supporting any Stream
 ** By Morteza Rastegar
 */
 
